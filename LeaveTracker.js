@@ -5,13 +5,22 @@ function getAllEmployees() {
         .then(result => {
 
             console.log(result);
+            tblAllEmployee = document.getElementById("tblAllEmployee").value;
 
             result.forEach(employee => {
+                tblAllEmployee.innerHTML += `
+                    <tr>
+                        <td>${employee.empId}</td>
+                        <td>${employee.empName}</td>
+                        <td>${employee.email}</td>
+                        <td>${employee.deptName}</td>
+                        <td>${employee.designation}</td>
+                        <td>${employee.sickLeaveBalance}</td>
+                        <td>${employee.paidLeaveBalance}</td>
+                    </tr>
+                
+                `
 
-                console.log(employee.empId);
-                console.log(employee.empName);
-                console.log(employee.sickLeaveBalance);
-                console.log(employee.paidLeaveBalance);
 
             });
 
