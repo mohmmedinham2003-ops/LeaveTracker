@@ -5,7 +5,7 @@ function getAllEmployees() {
         .then(result => {
 
             console.log(result);
-            tblAllEmployee = document.getElementById("tblAllEmployee");
+           let tblAllEmployee = document.getElementById("tblAllEmployee");
 
             result.forEach(employee => {
                 tblAllEmployee.innerHTML += `
@@ -42,6 +42,31 @@ function getEmployeeById() {
         .then(result => {
 
             console.log(result);
+
+            let tblAllEmployee = document.getElementById("tblAllEmployee");
+
+            tblAllEmployee.innerHTML = `
+            <tr>
+            <th>id</th>
+            <th>name</th>
+            <th>email</th>
+            <th>deptName    </th>
+            <th>designation</th>
+            <th>sickLeaveBalance</th>
+            <th>paidLeaveBalance</th>
+        </tr>`;
+
+        tblAllEmployee.innerHTML += `
+        <tr>
+                    <td>${result.empId}</td>
+                    <td>${result.empName}</td>
+                    <td>${result.email}</td>
+                    <td>${result.deptName}</td>
+                    <td>${result.designation}</td>
+                    <td>${result.sickLeaveBalance}</td>
+                    <td>${result.paidLeaveBalance}</td>
+                </tr>
+        `;
 
         })
         .catch(error => {
