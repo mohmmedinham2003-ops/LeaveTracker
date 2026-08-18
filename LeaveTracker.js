@@ -73,3 +73,15 @@ function getEmployeeById() {
             console.log(error);
         });
 }
+
+
+function createEmployee(){
+let employee = {
+    
+
+
+
+}
+
+
+}
