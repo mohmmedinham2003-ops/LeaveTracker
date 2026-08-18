@@ -119,6 +119,7 @@ function createEmployee() {
         .then(result => {
 
             console.log(result);
+            alert("Employee Created");
 
         })
         .catch(error => {

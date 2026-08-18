@@ -35,29 +35,50 @@
     </table>
 
 
-    <div class="container mt-4">
 
+<form class="m-5 card p-5">
     <h2>Create Employee</h2>
 
-    <input type="text" id="txtEmpName" placeholder="Employee Name" class="form-control mb-2">
+    <div class="mb-3">
+        <label for="txtEmpName" class="form-label">Employee Name</label>
+        <input type="text" class="form-control" id="txtEmpName">
+    </div>
 
-    <input type="text" id="txtContactNo" placeholder="Contact Number" class="form-control mb-2">
+    <div class="mb-3">
+        <label for="txtContactNo" class="form-label">Contact Number</label>
+        <input type="text" class="form-control" id="txtContactNo">
+    </div>
 
-    <input type="email" id="txtEmail" placeholder="Email" class="form-control mb-2">
+    <div class="mb-3">
+        <label for="txtEmail" class="form-label">Email address</label>
+        <input type="email" class="form-control" id="txtEmail">
+    </div>
 
-    <input type="text" id="txtDeptName" placeholder="Department" class="form-control mb-2">
+    <div class="mb-3">
+        <label for="txtDeptName" class="form-label">Department</label>
+        <input type="text" class="form-control" id="txtDeptName">
+    </div>
 
-    <input type="text" id="txtDesignation" placeholder="Designation" class="form-control mb-2">
+    <div class="mb-3">
+        <label for="txtDesignation" class="form-label">Designation</label>
+        <input type="text" class="form-control" id="txtDesignation">
+    </div>
 
-    <input type="text" id="txtUserName" placeholder="Username" class="form-control mb-2">
+    <div class="mb-3">
+        <label for="txtUserName" class="form-label">Username</label>
+        <input type="text" class="form-control" id="txtUserName">
+    </div>
 
-    <input type="password" id="txtPassword" placeholder="Password" class="form-control mb-2">
+    <div class="mb-3">
+        <label for="txtPassword" class="form-label">Password</label>
+        <input type="password" class="form-control" id="txtPassword">
+    </div>
 
-    <button onclick="createEmployee()" class="btn btn-success">
+    <button type="button" onclick="createEmployee()" class="btn btn-primary">
         Create Employee
     </button>
 
-</div>
+</form>
 
 
 
