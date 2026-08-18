@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,6 +8,7 @@
         integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <title>Document</title>
 </head>
+
 <body>
     <h1>leaveTracker</h1>
 
@@ -21,7 +23,7 @@
             <th>id</th>
             <th>name</th>
             <th>email</th>
-            <th>deptName    </th>
+            <th>deptName </th>
             <th>designation</th>
             <th>sickLeaveBalance</th>
             <th>paidLeaveBalance</th>
@@ -34,58 +36,114 @@
         </tr>
     </table>
 
+    <div>
+        <div class="row">
+            <div class="col-6">
+                <form class="m-5 card p-5">
+                    <h2 class="text-center">Create Employee</h2>
 
+                    <div class="mb-3">
+                        <label for="txtEmpName" class="form-label">Employee Name</label>
+                        <input type="text" class="form-control" id="txtEmpName">
+                    </div>
 
-<form class="m-5 card p-5">
-    <h2>Create Employee</h2>
+                    <div class="mb-3">
+                        <label for="txtContactNo" class="form-label">Contact Number</label>
+                        <input type="text" class="form-control" id="txtContactNo">
+                    </div>
 
-    <div class="mb-3">
-        <label for="txtEmpName" class="form-label">Employee Name</label>
-        <input type="text" class="form-control" id="txtEmpName">
+                    <div class="mb-3">
+                        <label for="txtEmail" class="form-label">Email address</label>
+                        <input type="email" class="form-control" id="txtEmail">
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="txtDeptName" class="form-label">Department</label>
+                        <input type="text" class="form-control" id="txtDeptName">
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="txtDesignation" class="form-label">Designation</label>
+                        <input type="text" class="form-control" id="txtDesignation">
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="txtUserName" class="form-label">Username</label>
+                        <input type="text" class="form-control" id="txtUserName">
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="txtPassword" class="form-label">Password</label>
+                        <input type="password" class="form-control" id="txtPassword">
+                    </div>
+
+                    <button type="button" onclick="createEmployee()" class="btn btn-primary">
+                        Create Employee
+                    </button>
+
+                </form>
+            </div>
+
+            <div class="col-6">
+                <form class="m-5 card p-5">
+                    <h2 class="text-center">Update Employee</h2>
+
+                    <div class="mb-3">
+                        <label for="txtUpdateId" class="form-label">Employee ID</label>
+                        <input type="number" class="form-control" id="txtUpdateId">
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="txtUpdateName" class="form-label">Employee Name</label>
+                        <input type="text" class="form-control" id="txtUpdateName">
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="txtUpdateContact" class="form-label">Contact Number</label>
+                        <input type="text" class="form-control" id="txtUpdateContact">
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="txtUpdateEmail" class="form-label">Email</label>
+                        <input type="email" class="form-control" id="txtUpdateEmail">
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="txtUpdateDept" class="form-label">Department</label>
+                        <input type="text" class="form-control" id="txtUpdateDept">
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="txtUpdateDesignation" class="form-label">Designation</label>
+                        <input type="text" class="form-control" id="txtUpdateDesignation">
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="txtUpdateUsername" class="form-label">Username</label>
+                        <input type="text" class="form-control" id="txtUpdateUsername">
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="txtUpdatePassword" class="form-label">Password</label>
+                        <input type="password" class="form-control" id="txtUpdatePassword">
+                    </div>
+
+                    <button type="button" onclick="updateEmployee()" class="btn btn-warning">
+                        Update Employee
+                    </button>
+
+                </form>
+
+            </div>
+        </div>
+
     </div>
 
-    <div class="mb-3">
-        <label for="txtContactNo" class="form-label">Contact Number</label>
-        <input type="text" class="form-control" id="txtContactNo">
-    </div>
 
-    <div class="mb-3">
-        <label for="txtEmail" class="form-label">Email address</label>
-        <input type="email" class="form-control" id="txtEmail">
-    </div>
-
-    <div class="mb-3">
-        <label for="txtDeptName" class="form-label">Department</label>
-        <input type="text" class="form-control" id="txtDeptName">
-    </div>
-
-    <div class="mb-3">
-        <label for="txtDesignation" class="form-label">Designation</label>
-        <input type="text" class="form-control" id="txtDesignation">
-    </div>
-
-    <div class="mb-3">
-        <label for="txtUserName" class="form-label">Username</label>
-        <input type="text" class="form-control" id="txtUserName">
-    </div>
-
-    <div class="mb-3">
-        <label for="txtPassword" class="form-label">Password</label>
-        <input type="password" class="form-control" id="txtPassword">
-    </div>
-
-    <button type="button" onclick="createEmployee()" class="btn btn-primary">
-        Create Employee
-    </button>
-
-</form>
-
-
-
-
-     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
         crossorigin="anonymous"></script>
     <script src="leaveTracker.js"></script>
 </body>
+
 </html>

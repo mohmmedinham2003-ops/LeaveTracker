@@ -130,3 +130,63 @@ function createEmployee() {
 
         });
 }
+
+
+function updateEmployee() {
+
+    let id = document.getElementById("txtUpdateId").value;
+
+    let employee = {
+
+        empId: Number(id),
+
+        empName: document.getElementById("txtUpdateName").value,
+
+        contactNo: document.getElementById("txtUpdateContact").value,
+
+        email: document.getElementById("txtUpdateEmail").value,
+
+        deptName: document.getElementById("txtUpdateDept").value,
+
+        designation: document.getElementById("txtUpdateDesignation").value,
+
+        createdDate: new Date().toISOString(),
+
+        userName: document.getElementById("txtUpdateUsername").value,
+
+        password: document.getElementById("txtUpdatePassword").value,
+
+        sickLeaveBalance: 10,
+
+        paidLeaveBalance: 10,
+
+        role: "Employee"
+    };
+
+
+    console.log(employee);
+
+
+    fetch(`https://api.freeprojectapi.com/api/LeaveTracker/UpdateEmployee?id=${id}`, {
+
+        method: "PUT",
+
+        headers: {
+            "Content-Type": "application/json"
+        },
+
+        body: JSON.stringify(employee)
+
+    })
+        .then(response => response.json())
+        .then(result => {
+
+            console.log(result);
+
+        })
+        .catch(error => {
+
+            console.log(error);
+
+        });
+}
