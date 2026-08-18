@@ -17,6 +17,8 @@ function getAllEmployees() {
                         <td>${employee.designation}</td>
                         <td>${employee.sickLeaveBalance}</td>
                         <td>${employee.paidLeaveBalance}</td>
+
+                        
                     </tr>
                 
                 `
