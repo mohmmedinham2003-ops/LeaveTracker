@@ -5,7 +5,7 @@ function getAllEmployees() {
         .then(result => {
 
             console.log(result);
-           let tblAllEmployee = document.getElementById("tblAllEmployee");
+            let tblAllEmployee = document.getElementById("tblAllEmployee");
 
             result.forEach(employee => {
                 tblAllEmployee.innerHTML += `
@@ -18,6 +18,15 @@ function getAllEmployees() {
                         <td>${employee.sickLeaveBalance}</td>
                         <td>${employee.paidLeaveBalance}</td>
 
+                        <td>
+                        <div>
+                            <button class="btn btn-danger" onclick="deleteEmployee(${employee.empId})">
+                                Delete
+                            </button>
+
+                        </div>
+                         </td>
+
                         
                     </tr>
                 
@@ -29,7 +38,7 @@ function getAllEmployees() {
         })
         .catch(error => {
             console.log(error);
-            
+
         })
 }
 
@@ -58,7 +67,7 @@ function getEmployeeById() {
             <th>paidLeaveBalance</th>
         </tr>`;
 
-        tblAllEmployee.innerHTML += `
+            tblAllEmployee.innerHTML += `
         <tr>
                     <td>${result.empId}</td>
                     <td>${result.empName}</td>
@@ -109,15 +118,15 @@ function createEmployee() {
 
     console.log(employee);
 
-    fetch("https://api.freeprojectapi.com/api/LeaveTracker/CreateNewEmployee",{
+    fetch("https://api.freeprojectapi.com/api/LeaveTracker/CreateNewEmployee", {
         method: "POST",
 
         headers: {
             "Content-Type": "application/json"
         },
-        body:JSON.stringify(employee)
+        body: JSON.stringify(employee)
     })
-    .then(response => response.json())
+        .then(response => response.json())
         .then(result => {
 
             console.log(result);
@@ -189,4 +198,33 @@ function updateEmployee() {
             console.log(error);
 
         });
+}
+
+function deleteEmployee(empId) {
+
+    fetch(`https://api.freeprojectapi.com/api/LeaveTracker/DeleteEmployee?id=${empId}`,{
+        method:"DELETE"
+
+    })
+    .then(response => {
+
+            if (response.ok) {
+
+                alert("Employee Deleted Successfully!");
+                location.reload();
+
+            } else {
+
+                alert("Failed to delete employee");
+
+            }
+
+        })
+        .catch(error => {
+
+            console.log(error);
+            alert("Something went wrong");
+
+        });
+
 }
