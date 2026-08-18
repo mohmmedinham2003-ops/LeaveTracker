@@ -75,13 +75,38 @@ function getEmployeeById() {
 }
 
 
-function createEmployee(){
-let employee = {
-    
+function createEmployee() {
+
+    let employee = {
+
+        empId: 0,
+
+        empName: document.getElementById("txtEmpName").value,
+
+        contactNo: document.getElementById("txtContactNo").value,
+
+        email: document.getElementById("txtEmail").value,
+
+        deptName: document.getElementById("txtDeptName").value,
+
+        designation: document.getElementById("txtDesignation").value,
+
+        createdDate: new Date().toISOString(),
+
+        userName: document.getElementById("txtUserName").value,
+
+        password: document.getElementById("txtPassword").value,
+
+        sickLeaveBalance: 10,
+
+        paidLeaveBalance: 10,
+
+        role: "Employee"
+    };
 
 
+    console.log(employee);
 
-}
-
+    fetch()
 
 }
