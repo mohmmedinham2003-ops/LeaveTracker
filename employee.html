@@ -10,79 +10,91 @@
 </head>
 
 <body>
+    <h1 class="text-center bg-primary text-white p-3">
+        Employee Interface
+    </h1>
+
+    <div class="d-flex justify-content-end m-3">
+
+        <div class="form-check form-switch d-inline-flex align-items-center">
+
+            <input class="form-check-input" type="checkbox" role="switch" id="switchAdmin">
+
+            <label class="form-check-label ms-2" for="switchAdmin">
+
+                Admin Mode
+
+            </label>
+
+        </div>
+
+    </div>
+    <br>
+
     <form class="m-5 card p-5">
 
-    <h2 class="text-center">Apply for Leave</h2>
 
-    <div class="mb-3">
-        <label for="txtLeaveEmpId" class="form-label">
-            Employee ID
-        </label>
+        <h2 class="text-center">Apply for Leave</h2>
 
-        <input type="number"
-               class="form-control"
-               id="txtLeaveEmpId">
-    </div>
+        <div class="mb-3">
+            <label for="txtLeaveEmpId" class="form-label">
+                Employee ID
+            </label>
 
-    <div class="mb-3">
-        <label for="txtFromDate" class="form-label">
-            From Date
-        </label>
+            <input type="number" class="form-control" id="txtLeaveEmpId">
+        </div>
 
-        <input type="date"
-               class="form-control"
-               id="txtFromDate">
-    </div>
+        <div class="mb-3">
+            <label for="txtFromDate" class="form-label">
+                From Date
+            </label>
 
-    <div class="mb-3">
-        <label for="txtToDate" class="form-label">
-            To Date
-        </label>
+            <input type="date" class="form-control" id="txtFromDate">
+        </div>
 
-        <input type="date"
-               class="form-control"
-               id="txtToDate">
-    </div>
+        <div class="mb-3">
+            <label for="txtToDate" class="form-label">
+                To Date
+            </label>
 
-    <div class="mb-3">
-        <label for="txtLeaveReason" class="form-label">
-            Reason
-        </label>
+            <input type="date" class="form-control" id="txtToDate">
+        </div>
 
-        <textarea class="form-control"
-                  id="txtLeaveReason"></textarea>
-    </div>
+        <div class="mb-3">
+            <label for="txtLeaveReason" class="form-label">
+                Reason
+            </label>
 
-    <div class="mb-3">
-        <label for="txtRequestLeaveType" class="form-label">
-            Leave Type
-        </label>
+            <textarea class="form-control" id="txtLeaveReason"></textarea>
+        </div>
 
-        <select class="form-select"
-                id="txtRequestLeaveType">
+        <div class="mb-3">
+            <label for="txtRequestLeaveType" class="form-label">
+                Leave Type
+            </label>
 
-            <option value="">Select Leave Type</option>
+            <select class="form-select" id="txtRequestLeaveType">
 
-            <option value="paidLeave">
-                Paid Leave
-            </option>
+                <option value="">Select Leave Type</option>
 
-            <option value="sickLeave">
-                Sick Leave
-            </option>
+                <option value="paidLeave">
+                    Paid Leave
+                </option>
 
-        </select>
-    </div>
+                <option value="sickLeave">
+                    Sick Leave
+                </option>
 
-    <button type="button"
-            class="btn btn-primary"
-            onclick="requestLeave()">
+            </select>
+        </div>
 
-        Apply for Leave
+        <button type="button" class="btn btn-primary" onclick="requestLeave()">
 
-    </button>
+            Apply for Leave
 
-</form>
+        </button>
+
+    </form>
 
 
 

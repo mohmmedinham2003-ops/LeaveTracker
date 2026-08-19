@@ -1,3 +1,12 @@
+document.getElementById("switchAdmin").addEventListener("change", function () {
+
+    if (!this.checked) {
+
+        window.location.href = "leaveTracker.html";
+
+    }
+
+});
 function requestLeave() {
 
     let leave = {
