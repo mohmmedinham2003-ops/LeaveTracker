@@ -277,8 +277,29 @@ function addLeaveBalance() {
 
 }
 
-function deleteLeaveBalance(){
+function deleteLeaveBalance(empId){
+    fetch(`https://api.freeprojectapi.com/api/LeaveTracker/deleteBalanceById?id=${empId}`, {
+        method: "DELETE"
+    })
+        .then(response => {
 
+            if (response.ok) {
 
-    
+                alert("Balance Deleted Successfully!");
+                location.reload();
+
+            } else {
+
+                alert("Failed to delete Balance");
+
+            }
+
+        })
+        .catch(error => {
+
+            console.log(error);
+            alert("Something went wrong");
+
+        });
+
 }
