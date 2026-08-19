@@ -276,3 +276,9 @@ function addLeaveBalance() {
 
 
 }
+
+function deleteLeaveBalance(){
+
+
+    
+}
