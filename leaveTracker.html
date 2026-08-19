@@ -11,11 +11,29 @@
 
 <body>
     <div>
-  <h1 class="text-center">Leave Tracker</h1>
+        <div class="row bg-danger-subtle">
+            <div class="col-10">
+                <h1 class="text-center p-2">Leave Tracker</h1>
 
-</div>
+            </div>
+            <div class="col-2 mt-2">
+                <div class="d-flex justify-content-end m-3">
 
-<br>
+                    <div class="form-check form-switch d-inline-flex align-items-center">
+
+                        <input class="form-check-input" type="checkbox" role="switch" id="switchAdmin" checked>
+
+                        <label class="form-check-label ms-2" for="switchAdmin">
+                            Admin Mode
+                        </label>
+
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <br>
 
 
 
@@ -28,8 +46,8 @@
                 <button onclick="getEmployeeById()">
                     Search Employee
                 </button>
-              
-<br><br>
+
+                <br><br>
                 <table table class="table table-bordered bg-body-secondary" border="1" id="tblAllEmployee">
                     <tr>
                         <th>id</th>

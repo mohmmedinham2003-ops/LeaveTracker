@@ -1,12 +1,4 @@
-document.getElementById("switchAdmin").addEventListener("change", function () {
 
-    if (!this.checked) {
-
-        window.location.href = "employee.html";
-
-    }
-
-});
 function getAllEmployees() {
 
     fetch("https://api.freeprojectapi.com/api/LeaveTracker/getAllEmployee")
@@ -322,3 +314,13 @@ function deleteLeaveBalance() {
 
     });
 }
+
+document.getElementById("switchAdmin").addEventListener("change", function () {
+
+    if (!this.checked) {
+
+        window.location.href = "employee.html";
+
+    }
+
+});
