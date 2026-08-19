@@ -277,29 +277,39 @@ function addLeaveBalance() {
 
 }
 
-function deleteLeaveBalance(empId){
-    fetch(`https://api.freeprojectapi.com/api/LeaveTracker/deleteBalanceById?id=${empId}`, {
+function deleteLeaveBalance() {
+
+    let balanceId = document.getElementById("txtBalanceId").value;
+
+    console.log("Deleting balance:", balanceId);
+
+    fetch(`https://api.freeprojectapi.com/api/LeaveTracker/deleteBalanceById?id=${balanceId}`, {
+
         method: "DELETE"
+
     })
-        .then(response => {
+    .then(response => {
 
-            if (response.ok) {
+        console.log("Status:", response.status);
 
-                alert("Balance Deleted Successfully!");
-                location.reload();
+        if (response.ok) {
 
-            } else {
+            alert("Balance Deleted Successfully!");
 
-                alert("Failed to delete Balance");
+            location.reload();
 
-            }
+        } else {
 
-        })
-        .catch(error => {
+            alert("Failed to delete Balance");
 
-            console.log(error);
-            alert("Something went wrong");
+        }
 
-        });
+    })
+    .catch(error => {
 
+        console.log(error);
+
+        alert("Something went wrong");
+
+    });
 }

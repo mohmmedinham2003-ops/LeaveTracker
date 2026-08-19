@@ -135,49 +135,56 @@
                 <form class="m-5 card p-5">
 
                     <div class="mb-3">
-                        <label for="txtBalanceEmpId" class="form-label">
-                            Employee ID
+                        <label for="txtBalanceId" class="form-label">
+                            Balance ID
                         </label>
 
-                        <input type="number" class="form-control" id="txtBalanceEmpId">
-                    </div>
+                        <input type="number" class="form-control" id="txtBalanceId">
+                        </div>
+                        <div class="mb-3">
+                            <label for="txtBalanceEmpId" class="form-label">
+                                Employee ID
+                            </label>
 
-                    <div class="mb-3">
-                        <label for="txtLeaveType" class="form-label">
-                            Leave Type
-                        </label>
+                            <input type="number" class="form-control" id="txtBalanceEmpId">
+                        </div>
 
-                        <select class="form-select" id="txtLeaveType">
+                        <div class="mb-3">
+                            <label for="txtLeaveType" class="form-label">
+                                Leave Type
+                            </label>
 
-                            <option value="">Select Leave Type</option>
+                            <select class="form-select" id="txtLeaveType">
 
-                            <option value="paidLeave">Paid Leave</option>
+                                <option value="">Select Leave Type</option>
 
-                            <option value="sickLeave">Sick Leave</option>
+                                <option value="paidLeave">Paid Leave</option>
 
-                        </select>
-                    </div>
+                                <option value="sickLeave">Sick Leave</option>
 
-                    <div class="mb-3">
-                        <label for="txtLeaveCount" class="form-label">
-                            Leave Count
-                        </label>
+                            </select>
+                        </div>
 
-                        <input type="number" class="form-control" id="txtLeaveCount">
-                    </div>
+                        <div class="mb-3">
+                            <label for="txtLeaveCount" class="form-label">
+                                Leave Count
+                            </label>
 
-                    <div class="d-flex gap-2">
-                        <button class="btn btn-success" type="button" onclick="addLeaveBalance()"
-                            class="btn btn-primary">
+                            <input type="number" class="form-control" id="txtLeaveCount">
+                        </div>
 
-                            Add Leave Balance
+                        <div class="d-flex gap-2">
+                            <button class="btn btn-success" type="button" onclick="addLeaveBalance()"
+                                class="btn btn-primary">
 
-                        </button>
+                                Add Leave Balance
 
-                        <button class="btn btn-danger" type="button" onclick="deleteLeaveBalance()"> Delete Leave
-                            Balance</button>
+                            </button>
 
-                    </div>
+                            <button class="btn btn-danger" type="button" onclick="deleteLeaveBalance()"> Delete Leave
+                                Balance</button>
+
+                        </div>
 
                 </form>
 
