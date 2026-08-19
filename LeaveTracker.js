@@ -202,11 +202,11 @@ function updateEmployee() {
 
 function deleteEmployee(empId) {
 
-    fetch(`https://api.freeprojectapi.com/api/LeaveTracker/DeleteEmployee?id=${empId}`,{
-        method:"DELETE"
+    fetch(`https://api.freeprojectapi.com/api/LeaveTracker/DeleteEmployee?id=${empId}`, {
+        method: "DELETE"
 
     })
-    .then(response => {
+        .then(response => {
 
             if (response.ok) {
 
@@ -226,5 +226,26 @@ function deleteEmployee(empId) {
             alert("Something went wrong");
 
         });
+
+}
+
+function addLeaveBalance() {
+
+    let balance = {
+        balanceId: 0,
+
+        empId: Number(document.getElementById("txtBalanceEmpId").value),
+
+
+        updatedDate: new Date().toISOString(),
+
+        count: Number(
+            document.getElementById("txtLeaveCount").value
+        ),
+
+        updateBy: 360,
+
+        leaveType: document.getElementById("txtLeaveType").value
+    };
 
 }
