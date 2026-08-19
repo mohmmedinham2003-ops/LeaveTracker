@@ -16,30 +16,30 @@
         <div class="row">
 
             <div class="col-8">
-   <input type="text" id="txtEmployeeId" placeholder="Enter employee ID">
+                <input type="text" id="txtEmployeeId" placeholder="Enter employee ID">
 
-    <button onclick="getEmployeeById()">
-        Search Employee
-    </button>
+                <button onclick="getEmployeeById()">
+                    Search Employee
+                </button>
 
-    <table table class="table table-bordered bg-body-secondary" border="1" id="tblAllEmployee">
-        <tr>
-            <th>id</th>
-            <th>name</th>
-            <th>email</th>
-            <th>deptName </th>
-            <th>designation</th>
-            <th>sickLeaveBalance</th>
-            <th>paidLeaveBalance</th>
-            <th>Action</th>
-        </tr>
+                <table table class="table table-bordered bg-body-secondary" border="1" id="tblAllEmployee">
+                    <tr>
+                        <th>id</th>
+                        <th>name</th>
+                        <th>email</th>
+                        <th>deptName </th>
+                        <th>designation</th>
+                        <th>sickLeaveBalance</th>
+                        <th>paidLeaveBalance</th>
+                        <th>Action</th>
+                    </tr>
 
-    </table>
+                </table>
             </div>
 
             <div class="col-4">
 
-                <form class="m-5 card p-5">
+                <form class="m-4 card p-5">
                     <h2 class="text-center">Create Employee</h2>
 
                     <div class="mb-3">
@@ -82,7 +82,7 @@
                     </button>
 
                 </form>
-            
+
                 <form class="m-5 card p-5">
                     <h2 class="text-center">Update Employee</h2>
 
@@ -128,6 +128,48 @@
 
                     <button type="button" onclick="updateEmployee()" class="btn btn-warning">
                         Update Employee
+                    </button>
+
+                </form>
+
+                <form class="m-5 card p-5">
+
+                    <div class="mb-3">
+                        <label for="txtBalanceEmpId" class="form-label">
+                            Employee ID
+                        </label>
+
+                        <input type="number" class="form-control" id="txtBalanceEmpId">
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="txtLeaveType" class="form-label">
+                            Leave Type
+                        </label>
+
+                        <select class="form-select" id="txtLeaveType">
+
+                            <option value="">Select Leave Type</option>
+
+                            <option value="paidLeave">Paid Leave</option>
+
+                            <option value="sickLeave">Sick Leave</option>
+
+                        </select>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="txtLeaveCount" class="form-label">
+                            Leave Count
+                        </label>
+
+                        <input type="number" class="form-control" id="txtLeaveCount">
+                    </div>
+
+                    <button type="button" onclick="addLeaveBalance()" class="btn btn-primary">
+
+                        Add Leave Balance
+
                     </button>
 
                 </form>
