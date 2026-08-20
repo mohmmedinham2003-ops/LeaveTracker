@@ -315,6 +315,54 @@ function deleteLeaveBalance() {
     });
 }
 
+function getLeaveRequests() {
+
+    fetch("https://api.freeprojectapi.com/api/LeaveTracker/request")
+        .then(response => response.json())
+        .then(result => {
+
+            result.forEach(leave => {
+
+                document.getElementById("tblLeaveRequests").innerHTML += `
+                    <tr>
+                        <td>${leave.leaveId}</td>
+                        <td>${leave.empName}</td>
+                        <td>${leave.leaveType}</td>
+                        <td>${leave.fromDate}</td>
+                        <td>${leave.toDate}</td>
+                        <td>${leave.reason}</td>
+                    </tr>
+                `;
+
+            });
+
+        });
+}
+
+getLeaveRequests();
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 document.getElementById("switchAdmin").addEventListener("change", function () {
 
     if (!this.checked) {
