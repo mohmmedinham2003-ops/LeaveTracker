@@ -40,7 +40,7 @@
     <div>
         <div class="row">
 
-            <div class="col-8 table-responsive" style="max-height:1000px; overflow-y:auto;">
+            <div class="col-8">
                 <input type="text" id="txtEmployeeId" placeholder="Enter employee ID">
 
                 <button onclick="getEmployeeById()">
@@ -48,7 +48,8 @@
                 </button>
 
                 <br><br>
-                <div>
+                <div class="table-responsive" style="max-height: 1050px; overflow-y: auto;">
+                    <h2 class="text-center bg-success"> All Employees Details</h2>
                     <table table class="table table-bordered bg-body-secondary" border="1" id="tblAllEmployee">
                         <tr>
                             <th>id</th>
@@ -62,21 +63,25 @@
                         </tr>
 
                     </table>
+                </div> <br><br>
+
+                <div class="table-responsive" style="max-height: 1070px; overflow-y: auto;">
+                    <h2 class="text-center bg-success"> All Employees Leave Applied Details</h2>
+
+                    <table able table class="table table-bordered bg-body-secondary" border="1" id="tblLeaveRequests">
+
+                        <tr>
+                            <th>Leave ID</th>
+                            <th>Employee</th>
+                            <th>Leave Type</th>
+                            <th>From</th>
+                            <th>To</th>
+                            <th>Reason</th>
+                        </tr>
+
+                    </table>
                 </div>
 
-
-                <table able table class="table table-bordered bg-body-secondary" border="1" id="tblLeaveRequests">
-
-                    <tr>
-                        <th>Leave ID</th>
-                        <th>Employee</th>
-                        <th>Leave Type</th>
-                        <th>From</th>
-                        <th>To</th>
-                        <th>Reason</th>
-                    </tr>
-
-                </table>
             </div>
 
             <div class="col-4">
