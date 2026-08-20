@@ -11,7 +11,7 @@
 
 <body>
     <div>
-        <div class="row bg-danger-subtle">
+        <div class="row bg-warning">
             <div class="col-10">
                 <h1 class="text-center">
                     Employee Interface
@@ -41,103 +41,113 @@
 
     <br>
 
+    <div>
+        <div class="row">
+            <div class="col-4">
+                <form class="m-5 card p-5">
 
-    <form class="m-5 card p-5">
+
+                    <h2 class="text-center">Apply for Leave</h2>
+
+                    <div class="mb-3">
+                        <label for="txtLeaveEmpId" class="form-label">
+                            Employee ID
+                        </label>
+
+                        <input type="number" class="form-control" id="txtLeaveEmpId">
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="txtFromDate" class="form-label">
+                            From Date
+                        </label>
+
+                        <input type="date" class="form-control" id="txtFromDate">
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="txtToDate" class="form-label">
+                            To Date
+                        </label>
+
+                        <input type="date" class="form-control" id="txtToDate">
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="txtLeaveReason" class="form-label">
+                            Reason
+                        </label>
+
+                        <textarea class="form-control" id="txtLeaveReason"></textarea>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="txtRequestLeaveType" class="form-label">
+                            Leave Type
+                        </label>
+
+                        <select class="form-select" id="txtRequestLeaveType">
+
+                            <option value="">Select Leave Type</option>
+
+                            <option value="paidLeave">
+                                Paid Leave
+                            </option>
+
+                            <option value="sickLeave">
+                                Sick Leave
+                            </option>
+
+                        </select>
+                    </div>
+
+                    <button type="button" class="btn btn-primary" onclick="requestLeave()">
+
+                        Apply for Leave
+
+                    </button>
+
+                </form>
+
+            </div>
+
+            <div class="col-8">
+                <div class="m-5">
+
+                    <h2 class="text-center bg-success"> My Leave requestLeave</h2>
 
 
-        <h2 class="text-center">Apply for Leave</h2>
+                    <div class="d-flex gap-2 mb-3">
+                        <input type="number" class="form-control" id="txtLeaveRequestEmpId"
+                            placeholder="Enter Employee ID">
 
-        <div class="mb-3">
-            <label for="txtLeaveEmpId" class="form-label">
-                Employee ID
-            </label>
+                        <button type="button" class="btn btn-primary" onclick="getMyLeaveRequests()">
 
-            <input type="number" class="form-control" id="txtLeaveEmpId">
+                            Search
+
+                        </button>
+
+                    </div>
+
+                    <table class="table table-bordered" id="tblMyLeaveRequests">
+                        <tr>
+                            <th>Leave ID</th>
+                            <th>Employee ID</th>
+                            <th>Employee Name</th>
+                            <th>Leave Type</th>
+                            <th>From Date</th>
+                            <th>To Date</th>
+                            <th>Reason</th>
+                            <th>Leave Date</th>
+
+
+                        </tr>
+
+                    </table>
+
+                </div>
+            </div>
         </div>
-
-        <div class="mb-3">
-            <label for="txtFromDate" class="form-label">
-                From Date
-            </label>
-
-            <input type="date" class="form-control" id="txtFromDate">
-        </div>
-
-        <div class="mb-3">
-            <label for="txtToDate" class="form-label">
-                To Date
-            </label>
-
-            <input type="date" class="form-control" id="txtToDate">
-        </div>
-
-        <div class="mb-3">
-            <label for="txtLeaveReason" class="form-label">
-                Reason
-            </label>
-
-            <textarea class="form-control" id="txtLeaveReason"></textarea>
-        </div>
-
-        <div class="mb-3">
-            <label for="txtRequestLeaveType" class="form-label">
-                Leave Type
-            </label>
-
-            <select class="form-select" id="txtRequestLeaveType">
-
-                <option value="">Select Leave Type</option>
-
-                <option value="paidLeave">
-                    Paid Leave
-                </option>
-
-                <option value="sickLeave">
-                    Sick Leave
-                </option>
-
-            </select>
-        </div>
-
-        <button type="button" class="btn btn-primary" onclick="requestLeave()">
-
-            Apply for Leave
-
-        </button>
-
-    </form>
-
-    <div class="m-5">
-        <h2 class="text-center">
-            My Leave requestLeave
-        </h2>
-
-        <div class="d-flex gap-2 mb-3">
-            <input type="number" class="form-control" id="txtLeaveRequestEmpId" placeholder="Enter Employee ID">
-
-            <button type="button" class="btn btn-primary" onclick="getMyLeaveRequests()">
-
-                Search
-
-            </button>
-
-        </div>
-
-        <table class="table table-bordered" id="tblMyLeaveRequests">
-            <tr>
-                <th>Leave ID</th>
-                <th>Employee ID</th>
-                <th>Employee Name</th>
-                <th>Leave Type</th>
-                <th>From Date</th>
-                <th>To Date</th>
-                <th>Reason</th>
-                <th>Leave Date</th>
-
-
-            </tr>
-
-        </table>
 
     </div>
 
