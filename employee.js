@@ -106,25 +106,60 @@ function getMyLeaveRequests() {
 }
 
 
+function getEmployeeDashboard() {
+
+    let empId = document.getElementById("txtDashboardEmpId").value;
+
+    fetch(`https://api.freeprojectapi.com/api/LeaveTracker/dashboard/${empId}`)
+        .then(response => response.json())
+        .then(result => {
+
+            console.log(result);
+
+            document.getElementById("lblEmpId").innerText =
+                result.empId;
+
+            document.getElementById("lblEmpName").innerText =
+                result.empName;
+
+            document.getElementById("lblDepartment").innerText =
+                result.department;
+
+            document.getElementById("lblDesignation").innerText =
+                result.designation;
 
 
 
+            document.getElementById("lblPaidAvailable").innerText =
+                result.leaveSummary.paidLeave.available;
+
+            document.getElementById("lblPaidTaken").innerText =
+                result.leaveSummary.paidLeave.taken;
 
 
 
+            document.getElementById("lblSickAvailable").innerText =
+                result.leaveSummary.sickLeave.available;
+
+            document.getElementById("lblSickTaken").innerText =
+                result.leaveSummary.sickLeave.taken;
 
 
 
+            document.getElementById("lblTotalAvailable").innerText =
+                result.leaveSummary.total.totalAvailable;
 
+            document.getElementById("lblTotalTaken").innerText =
+                result.leaveSummary.total.totalTaken;
 
+        })
+        .catch(error => {
 
+            console.log(error);
 
+        });
 
-
-
-
-
-
+}
 
 
 
