@@ -42,117 +42,137 @@
     <br>
 
 
-    <div class="container mt-4">
+<div class="container mt-4">
 
-        <div class="row">
-            <div class="col-md-4">
+    <div class="card p-4 mb-4">
 
-                <div class="card p-4">
+        <h4>Search Employee Dashboard</h4>
 
-                    <h4>Employee Information</h4>
+        <div class="d-flex gap-2">
 
-                    <p>
-                        <strong>ID:</strong>
-                        <span id="lblEmpName"></span>
+            <input type="number"
+                   class="form-control"
+                   id="txtDashboardEmpId"
+                   placeholder="Enter Employee ID">
 
-                    <p>
-                        <strong>Name:</strong>
-                        <span id="lblEmpName"></span>
-                    </p>
+            <button type="button"
+                    class="btn btn-primary"
+                    onclick="getEmployeeDashboard()">
 
-                    <p>
-                        <strong>Department:</strong>
-                        <span id="lblDepartment"></span>
-                    </p>
+                Search
 
-                    <p>
-                        <strong>Designation:</strong>
-                        <span id="lblDesignation"></span>
-                    </p>
-
-                    </p>
-                </div>
-            </div>
-
-            <div class="col-md-4">
-                <div class="card p-4">
-                    <h4>Paid Leave</h4>
-
-                    <p>
-                        Available:
-                        <strong id="lblPaidAvailable"></strong>
-                    </p>
-
-                    <p>
-                        Taken:
-                        <strong id="lblPaidTaken"></strong>
-                    </p>
-                </div>
-            </div>
-            <div class="col-md-4">
-                <div class="card p-4">
-                    <h4>Sick Leave</h4>
-                    <p>
-                        Available:
-                        <strong id="lblSickAvailable"></strong>
-                    </p>
-
-                    <p>
-                        Taken:
-                        <strong id="lblSickTaken"></strong>
-                    </p>
-
-                </div>
-            </div>
-
-        </div>
-
-        <div class="card p-4 mt-4">
-            <h4>leave Summary</h4>
-            <div class="row text-center"></div>
-            <div class="col">
-                <h5>Total Available: </h5>
-                <h2 id="lblTotalAvailable"></h2>
-                <div class="col">
-                    <h5>Total Taken:</h5>
-                    <h2 id="lblTotalTaken"></h2>
-                </div>
-            </div>
-
-
+            </button>
 
         </div>
 
     </div>
 
 
+    <div class="row">
+
+        <div class="col-md-4">
+
+            <div class="card p-4">
+
+                <h4>Employee Information</h4>
+
+                <p>
+                    <strong>ID:</strong>
+                    <span id="lblEmpId"></span>
+                </p>
+
+                <p>
+                    <strong>Name:</strong>
+                    <span id="lblEmpName"></span>
+                </p>
+
+                <p>
+                    <strong>Department:</strong>
+                    <span id="lblDepartment"></span>
+                </p>
+
+                <p>
+                    <strong>Designation:</strong>
+                    <span id="lblDesignation"></span>
+                </p>
+
+            </div>
+
+        </div>
 
 
+        <div class="col-md-4">
+
+            <div class="card p-4">
+
+                <h4>Paid Leave</h4>
+
+                <p>
+                    Available:
+                    <strong id="lblPaidAvailable"></strong>
+                </p>
+
+                <p>
+                    Taken:
+                    <strong id="lblPaidTaken"></strong>
+                </p>
+
+            </div>
+
+        </div>
 
 
+        <div class="col-md-4">
+
+            <div class="card p-4">
+
+                <h4>Sick Leave</h4>
+
+                <p>
+                    Available:
+                    <strong id="lblSickAvailable"></strong>
+                </p>
+
+                <p>
+                    Taken:
+                    <strong id="lblSickTaken"></strong>
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
 
 
+    <div class="card p-4 mt-4">
+
+        <h4>Leave Summary</h4>
+
+        <div class="row text-center">
+
+            <div class="col">
+
+                <h5>Total Available</h5>
+
+                <h2 id="lblTotalAvailable"></h2>
+
+            </div>
 
 
+            <div class="col">
 
+                <h5>Total Taken</h5>
 
+                <h2 id="lblTotalTaken"></h2>
 
+            </div>
 
+        </div>
 
+    </div>
 
-
-
-
-
-
-
-
-
-
-
-
-
-
+</div>
 
     <div>
         <div class="row">
@@ -160,7 +180,7 @@
                 <form class="m-5 card p-5">
 
 
-                    <h2 class="text-center">Apply for Leave</h2>
+                    <h2 class="text-center">Apply for Leave</h2><br>
 
                     <div class="mb-3">
                         <label for="txtLeaveEmpId" class="form-label">
